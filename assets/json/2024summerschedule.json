@@ -457,44 +457,6 @@
         "organization_name": "DMV Vandals",
         "organization_public_id": "iscore",
         "has_live_stream": false
-      },
-      {
-        "event_id": "576CC86D-50FD-47AE-91D1-A2026547E45B",
-        "opponent_team": {
-          "name": "Los Potomac Clementes"
-        },
-        "is_full_day": false,
-        "start_ts": "2025-06-01T21:02:53Z",
-        "end_ts": "2025-06-01T23:39:07Z",
-        "timezone": "America/New_York",
-        "home_away": "away",
-        "score": {
-          "team": 10,
-          "opponent_team": 4
-        },
-        "game_status": "completed",
-        "organization_name": "DMV Vandals",
-        "organization_public_id": "iscore",
-        "has_live_stream": false
-      },
-      {
-        "event_id": "9A96AA77-DD25-432F-990C-B8776D2A0B3B",
-        "opponent_team": {
-          "name": "Alexandria As & Senators"
-        },
-        "is_full_day": false,
-        "start_ts": "2025-06-03T23:58:13Z",
-        "end_ts": "2025-06-04T02:38:41Z",
-        "timezone": "America/New_York",
-        "home_away": "away",
-        "score": {
-          "team": 13,
-          "opponent_team": 0
-        },
-        "game_status": "completed",
-        "organization_name": "DMV Vandals",
-        "organization_public_id": "iscore",
-        "has_live_stream": false
       }
     ],
     "team": {
